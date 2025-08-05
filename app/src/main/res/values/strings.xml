@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">חדשות ישראל</string>
+    <string name="widget_description">וידג\'ט לחדשות ישראליות מכל האתרים המובילים</string>
+    <string name="refresh_news">רענן חדשות</string>
+    <string name="loading_news">טוען חדשות...</string>
+    <string name="error_loading_news">שגיאה בטעינת החדשות</string>
+    <string name="news_updated">החדשות עודכנו</string>
+    <string name="widget_error_loading_news">Error loading news</string>
+    <string name="widget_no_news">No news available. Tap refresh.</string>
+</resources>
+
